@@ -1,3 +1,1 @@
-Welcome to the BlueHouseProject wiki!
-
-Test wiki--
+테스트 위키 페이지 입니다. 
