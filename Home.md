@@ -11,5 +11,5 @@
 	
 피구르 형태	2015244129	컴퓨터공학과
 
-![](http://pasteboard.co/dxma4WUM5.jpg)
+![ ](http://pasteboard.co/dxma4WUM5.jpg)
 
