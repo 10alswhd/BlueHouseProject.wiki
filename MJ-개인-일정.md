@@ -4,4 +4,4 @@
 
 서울 통학
 
-![My IMG](‪C:\Users\swpc\Desktop\BlueHouseProject.jpg)
+![My IMG](‪C:/Users/swpc/Desktop/BlueHouseProject.jpg)
