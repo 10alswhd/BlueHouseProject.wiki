@@ -1,6 +1,2 @@
-월,금 - 공강 <br>
-수 - 16:30 이후 가능<br>
-화,목 - 15:30 이후 가능<br>
-
-서울 통학
+![](https://cdn.pbrd.co/images/dxJg3zPHA.jpg)
 
