@@ -1,3 +1,3 @@
-BlueHouse Sidebar test
+## BlueHouse
 
-[[클릭하지마|Test Wiki]]
+# 시간표
