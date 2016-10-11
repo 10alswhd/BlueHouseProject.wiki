@@ -1,1 +1,0 @@
-![시간표](http://www.ybmtedu.com/upload/publicData/201304021514409320718.jpg)
