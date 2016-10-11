@@ -1,1 +1,1 @@
-(e.g., [Test-Wiki](https://github.com/10alswhd/BlueHouseProject/wiki/Test-Wiki))
+[Test-Wiki](https://github.com/10alswhd/BlueHouseProject/wiki/Test-Wiki)
