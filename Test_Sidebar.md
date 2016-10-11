@@ -1,3 +1,3 @@
 BlueHouse Sidebar test
 
-[[my internal link|Test Wiki]]
+[[Do NOT click here|Test Wiki]]
