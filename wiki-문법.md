@@ -1,1 +1,1 @@
-https://github.com/10alswhd/BlueHouseProject/issues/99
+http://blog.kalkin7.com/2014/02/05/wordpress-markdown-quick-reference-for-koreans/
