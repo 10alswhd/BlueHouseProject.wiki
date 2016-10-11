@@ -1,1 +1,1 @@
-![시간표](https://onedrive.live.com/?cid=4A330125E9C1FB0C&id=4A330125E9C1FB0C%211357&parId=4A330125E9C1FB0C%211039&o=OneUp)
+![시간표](http://www.ybmtedu.com/upload/publicData/201304021514409320718.jpg)
