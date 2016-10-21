@@ -1,4 +1,4 @@
-![](https://cdn.pbrd.co/images/dxvee5MHN.jpg)
+![](https://cdn.pbrd.co/images/hHEcg3Bwj.jpg)
 
 공강시간
 
@@ -12,4 +12,3 @@
 
 금 공강
 
-통학버스를 타고 등하교 하기때문에 금요일에 나와야하면 몇일전에 미리 말씀해주셔야해요!
