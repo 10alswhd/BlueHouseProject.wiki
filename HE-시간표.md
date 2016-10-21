@@ -1,4 +1,4 @@
-![](https://cdn.pbrd.co/images/hHEcg3Bwj.jpg)
+![](https://cdn.pbrd.co/images/hHMWRWiG7.jpg)
 
 공강시간
 
