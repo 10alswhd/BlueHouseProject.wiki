@@ -1,4 +1,4 @@
-### blue House
+### BlueHouse
 * [[공지사항|BlueHouseProject]]
 
 ### 시간표
@@ -12,5 +12,5 @@
 ### Log
 * 작업일지
 
-###참고자료
+### 참고자료
 * [[Wiki문법|wiki 문법]]
