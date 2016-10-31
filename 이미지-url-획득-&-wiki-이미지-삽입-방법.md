@@ -1,6 +1,6 @@
 1. 검색창에 "pasteboard" 검색 <br>
 
-2. ![](https://cdn.pbrd.co/images/lER78kq5n.jpg)
+2. ![](https://cdn.pbrd.co/images/lEYLB53BD.jpg)
 
 3. ![](https://cdn.pbrd.co/images/lERLwjiU6.jpg)
 
