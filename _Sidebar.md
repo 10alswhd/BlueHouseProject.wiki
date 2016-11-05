@@ -1,5 +1,5 @@
 ### BlueHouse
-* [[공지사항(New)|BlueHouseProject]]
+* [[공지사항|BlueHouseProject]]
 
 ### 시간표
 * [[김민정|MJ 시간표]]
