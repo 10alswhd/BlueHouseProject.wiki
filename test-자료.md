@@ -1,1 +1,1 @@
-http://pasteboard.co/sb0C7ZGyK.png
+![](https://cdn.pbrd.co/images/sb0C7ZGyK.png)
