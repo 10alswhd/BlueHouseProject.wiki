@@ -1,5 +1,5 @@
 ### BlueHouse
-* [[공지사항|BlueHouseProject]]
+* [[공지사항(NEW)|BlueHouseProject]]
 
 ### 시간표
 * [[김민정|MJ 시간표]]
@@ -14,9 +14,6 @@
 
 ### COC 프로젝트
 * [[프로젝트 게시판|프로젝트 게시판]]
-
-### Log
-* 작업일지
 
 ### 참고자료
 * [[Wiki문법|wiki 문법]]
