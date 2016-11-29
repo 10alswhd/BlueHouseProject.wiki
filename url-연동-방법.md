@@ -1,4 +1,4 @@
-How can I open a URL in Android's web browser from my application?(조사자 - 피구르 형태)
+How can I open a URL in Android's web browser from my application? (조사자 - 피구르 형태)
 
 http://stackoverflow.com/questions/2201917/how-can-i-open-a-url-in-androids-web-browser-from-my-application
 
